@@ -26,11 +26,13 @@ As a student, I would like to have the ability to allow a partner to edit my cod
 ## Screenshots
 These screenshots capture the existing Snap<i>!</i> cloud. We will do our best to make our version a drop-in replacement for Snap!
 
-View a project listing:
-![screen shot 2015-02-25 at 1 58 30 pm](https://cloud.githubusercontent.com/assets/1505907/6381882/6669262c-bcf9-11e4-8095-f7a652630603.png)
+* View a project listing:
+    * ![screen shot 2015-02-25 at 1 58 30 pm](https://cloud.githubusercontent.com/assets/1505907/6381882/6669262c-bcf9-11e4-8095-f7a652630603.png)
 
-Log out menu:
-![screen shot 2015-02-25 at 1 57 50 pm](https://cloud.githubusercontent.com/assets/1505907/6381883/667fa4ba-bcf9-11e4-9d16-42b0dfdeede3.png)
+* Log out menu:
+     * ![screen shot 2015-02-25 at 1 57 50 pm](https://cloud.githubusercontent.com/assets/1505907/6381883/667fa4ba-bcf9-11e4-9d16-42b0dfdeede3.png)
 
+* Sign up screen:
+    * ![screen shot 2015-02-25 at 2 21 27 pm](https://cloud.githubusercontent.com/assets/1505907/6381991/15555a48-bcfa-11e4-9327-8caa9a4fa430.png)
 
 [vid]: https://drive.google.com/open?id=0Bz4PCnNknwnkY3o2WmoybzExYW8&authuser=1 
